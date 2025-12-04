@@ -2,7 +2,9 @@
 
 ![OpenFF Logo](images/open-ff-logo.png)
 
-[Niranda Perera](mailto:niranda.perera@gmail.com)[Vibhatha Abeykoon](mailto:vibhatha@gmail.com)[Chathura Widanage](mailto:chathurawidanage@gmail.com) 
+- [Niranda Perera](mailto:niranda.perera@gmail.com)
+- [Vibhatha Abeykoon](mailto:vibhatha@gmail.com)
+- [Chathura Widanage](mailto:chathurawidanage@gmail.com) 
 Dec 4, 2025
 
 # Goals
