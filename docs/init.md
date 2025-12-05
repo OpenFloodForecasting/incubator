@@ -2,24 +2,28 @@
 
 ![OpenFF Logo](images/open-ff-logo.png)
 
-- [Niranda Perera](mailto:niranda.perera@gmail.com)
-- [Vibhatha Abeykoon](mailto:vibhatha@gmail.com)
-- [Chathura Widanage](mailto:chathurawidanage@gmail.com) 
-Dec 4, 2025
-
 # Goals
 
-- Forecast flood risks associated with the Kelani River  
-- Archiving data regarding the weather  
-- Use analytical and prediction models   
-- Dashboard to publish statistics and forecasts  
-- Open source software stack for open collaboration  
-- APIs for App development
+- **Flood-risk forecasting**  
+  Develop a robust capability for predicting flood risks using integrated hydrological and hydrodynamic models, with the Kelani River (Sri Lanka) as the primary case study.
 
-# Non-Goals
+- **Automated modeling workflow**  
+  Implement a modular workflow that runs on a schedule or can be triggered manually to streamline end-to-end forecasting.
 
-- Build new forecasting models  
-- Design an alert system
+- **Forecast visualization platform**  
+  Provide interactive visualizations of forecast outputs alongside real-time measurements, including comparisons with historical events.
+
+- **Real-time data assimilation**  
+  Improve forecast accuracy through continuous real-time corrections based on observational data.
+
+- **AI/ML-driven insights**  
+  Apply AI/ML techniques for real-time data correction and intelligent workflow triggering based on predicted weather events.
+
+- **Open-source distribution**  
+  Release the full software stack as open source to support transparency, collaboration, and community-driven development.
+
+- **Public data API**  
+  Publish forecast results through an accessible public API to enable external applications and broader ecosystem integration.
 
 # Problem Statement
 
